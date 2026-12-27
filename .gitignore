@@ -1,0 +1,15 @@
+/.venv/
+/.setup-tmp/
+/.research-samples-*/
+/Portfolio/
+/Package Check/
+/Run-*/
+/Documentation/Baseline/
+/Documentation/First_Attempt/
+/Documentation/Independent_Run/
+/Documentation/Package_Verification/
+/Documentation/baseline-console.txt
+/.verify-*/
+/Edge_Vision_Release_Contract_Research.zip
+__pycache__/
+.pytest_cache/
